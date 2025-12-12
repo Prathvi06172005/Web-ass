@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Resume and bio website for Prathvi" />
+    <title>Prathvi | Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+    <header class="site-header">
+        <div class="brand">Prathvi</div>
+        <nav class="site-nav">
+            <a href="index.html" class="active">Home</a>
+            <a href="resume.html">Resume</a>
+            <a href="bio.html">Bio-data</a>
+        </nav>
+        <button id="themeToggle" aria-label="Toggle color theme">🌗</button>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero__content">
+                <p class="hero__eyebrow">Computer Science Student · Front-end Learner</p>
+                <h1>Hi, I'm Prathvi.</h1>
+                <p class="hero__lead">
+                    A motivated web developer in training, passionate about crafting
+                    accessible user interfaces and solving real problems with clean,
+                    modern code.
+                </p>
+                <div class="hero__actions">
+                    <a class="btn primary" href="resume.html">View Resume</a>
+                    <a class="btn ghost" href="bio.html">Explore Bio-data</a>
+                </div>
+            </div>
+            <div class="hero__card">
+                <h2>Quick Snapshot</h2>
+                <ul>
+                    <li><strong>Location:</strong> Bengaluru, India</li>
+                    <li><strong>Email:</strong> prathvi@example.com</li>
+                    <li><strong>Focus:</strong> Responsive web apps & UI systems</li>
+                    <li><strong>Currently:</strong> Final-year CSE student</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="grid" aria-label="Highlights">
+            <article class="card">
+                <h3>What I Do</h3>
+                <p>
+                    I design and implement user-centric web pages using semantic HTML,
+                    modular CSS, and progressively enhanced JavaScript.
+                </p>
+            </article>
+            <article class="card">
+                <h3>How I Work</h3>
+                <p>
+                    I prototype quickly, iterate with feedback, and keep performance
+                    front-of-mind to deliver fast, accessible experiences.
+                </p>
+            </article>
+            <article class="card">
+                <h3>What I Value</h3>
+                <p>
+                    Craftsmanship, continuous learning, and teamwork that empowers
+                    everyone to contribute ideas.
+                </p>
+            </article>
+        </section>
+
+        <section class="skills" aria-label="Skills">
+            <div class="section-header">
+                <h2>Core Skills</h2>
+                <p>Hover or tap to see confidence levels.</p>
+            </div>
+            <div class="skills__list">
+                <div class="skill" data-skill="HTML & CSS" data-level="90">
+                    <span>HTML & CSS</span>
+                    <div class="skill-bar"><span></span></div>
+                </div>
+                <div class="skill" data-skill="JavaScript" data-level="75">
+                    <span>JavaScript</span>
+                    <div class="skill-bar"><span></span></div>
+                </div>
+                <div class="skill" data-skill="Responsive Design" data-level="85">
+                    <span>Responsive Design</span>
+                    <div class="skill-bar"><span></span></div>
+                </div>
+                <div class="skill" data-skill="Collaboration" data-level="80">
+                    <span>Collaboration</span>
+                    <div class="skill-bar"><span></span></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="contact" aria-label="Contact">
+            <div class="section-header">
+                <h2>Let's Connect</h2>
+                <p>Reach out for collaboration, mentorship, or opportunities.</p>
+            </div>
+            <div class="contact__grid">
+                <div>
+                    <h3>Email</h3>
+                    <a href="mailto:prathvi@example.com">prathvi@example.com</a>
+                </div>
+                <div>
+                    <h3>Phone</h3>
+                    <a href="tel:+919876543210">+91 98765 43210</a>
+                </div>
+                <div>
+                    <h3>GitHub</h3>
+                    <a href="https://github.com/prathvi" target="_blank" rel="noreferrer">github.com/prathvi</a>
+                </div>
+                <div>
+                    <h3>LinkedIn</h3>
+                    <a href="https://linkedin.com/in/prathvi" target="_blank" rel="noreferrer">linkedin.com/in/prathvi</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>© <span id="year"></span> Prathvi. Crafted with semantic HTML, CSS, and jQuery.</p>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-3gJwYp2JpN96CBrum6BgqsYqS+8CA9nPddatsNR+JEY=" crossorigin="anonymous"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

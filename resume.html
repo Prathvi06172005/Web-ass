@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Detailed resume outlining education and experience." />
+    <title>Resume | Prathvi</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="resume-page">
+    <header class="site-header">
+        <div class="brand">Prathvi</div>
+        <nav class="site-nav">
+            <a href="index.html">Home</a>
+            <a href="resume.html" class="active">Resume</a>
+            <a href="bio.html">Bio-data</a>
+        </nav>
+        <button id="themeToggle" aria-label="Toggle color theme">🌗</button>
+    </header>
+
+    <main>
+        <section class="page-hero">
+            <h1>Resume</h1>
+            <p>A concise snapshot of my experience, education, and strengths.</p>
+            <a class="btn primary" href="#experience">Jump to Experience</a>
+        </section>
+
+        <section id="experience" class="timeline" aria-label="Experience">
+            <div class="section-header">
+                <h2>Experience</h2>
+                <p>Academic and freelance projects that demonstrate my approach.</p>
+            </div>
+            <article>
+                <h3>Front-end Intern · NextGen Labs</h3>
+                <span class="timeline__meta">Jun 2024 – Aug 2024 · Remote</span>
+                <ul>
+                    <li>Built responsive marketing pages using HTML5, CSS Grid, and GSAP animations.</li>
+                    <li>Improved Lighthouse performance scores from 64 to 91 by optimizing assets.</li>
+                    <li>Collaborated with designers via Figma and documented UI patterns.</li>
+                </ul>
+            </article>
+            <article>
+                <h3>Freelance Web Developer</h3>
+                <span class="timeline__meta">2023 – Present</span>
+                <ul>
+                    <li>Created landing pages and resume sites for peers using vanilla JS and Netlify.</li>
+                    <li>Implemented accessibility fixes (color contrast, keyboard nav, aria labels).</li>
+                    <li>Integrated contact forms with Google Apps Script automations.</li>
+                </ul>
+            </article>
+        </section>
+
+        <section class="timeline" aria-label="Education">
+            <div class="section-header">
+                <h2>Education</h2>
+            </div>
+            <article>
+                <h3>Bachelor of Technology · Computer Science</h3>
+                <span class="timeline__meta">Visvesvaraya Technological University · 2021 – 2025</span>
+                <p>Electives in UX engineering, data visualization, and software quality assurance.</p>
+            </article>
+            <article>
+                <h3>Certification · Responsive Web Design</h3>
+                <span class="timeline__meta">freeCodeCamp · 2023</span>
+                <p>300+ hours of practice with accessibility-first, mobile-friendly layouts.</p>
+            </article>
+        </section>
+
+        <section class="grid two-column" aria-label="Projects and Strengths">
+            <article class="card">
+                <h3>Featured Projects</h3>
+                <ul class="list-check">
+                    <li>Campus Navigator – Progressive web app with offline cached maps.</li>
+                    <li>FocusFlow – Pomodoro timer with CSS custom properties for theming.</li>
+                    <li>Resume Engine – JSON-driven resume builder with print-ready layout.</li>
+                </ul>
+            </article>
+            <article class="card">
+                <h3>Key Strengths</h3>
+                <ul class="list-check">
+                    <li>Semantic HTML & ARIA best practices</li>
+                    <li>Component-driven CSS architecture</li>
+                    <li>Version control & GitHub workflows</li>
+                    <li>Clear written + verbal communication</li>
+                </ul>
+            </article>
+        </section>
+
+        <section class="skills compact" aria-label="Toolbox">
+            <div class="section-header">
+                <h2>Toolbox</h2>
+                <p>Technologies I rely on to ship features.</p>
+            </div>
+            <div class="skills__chips">
+                <span>HTML5</span>
+                <span>CSS3 / Grid / Flexbox</span>
+                <span>JavaScript (ES6+)</span>
+                <span>jQuery</span>
+                <span>Figma</span>
+                <span>Git & GitHub</span>
+                <span>Vite</span>
+                <span>VS Code</span>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>Download a printable copy as PDF directly from this page (Ctrl/Cmd + P).</p>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-3gJwYp2JpN96CBrum6BgqsYqS+8CA9nPddatsNR+JEY=" crossorigin="anonymous"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
